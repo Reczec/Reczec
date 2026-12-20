@@ -6,10 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="https://reczec.github.io/recep-portfolio/"><img src="https://img.shields.io/badge/Portfolio-21262D?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/recep-ba%C5%9F/"><img src="https://img.shields.io/badge/LinkedIn-21262D?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:Recep.Bas_@hotmail.com"><img src="https://img.shields.io/badge/E--mail-21262D?style=for-the-badge" alt="E-mail"></a>
-  <a href="https://reczec.github.io/recep-portfolio/cv/CV_Recep_Bas.pdf"><img src="https://img.shields.io/badge/CV_(PDF)-21262D?style=for-the-badge" alt="CV (PDF)"></a>
+  <a href="https://reczec.github.io/recep-portfolio/"><img src="assets/btn-portfolio.svg" height="36" alt="Portfolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/recep-ba%C5%9F/"><img src="assets/btn-linkedin.svg" height="36" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:Recep.Bas_@hotmail.com"><img src="assets/btn-email.svg" height="36" alt="E-mail"></a>&nbsp;
+  <a href="https://reczec.github.io/recep-portfolio/cv/CV_Recep_Bas.pdf"><img src="assets/btn-cv.svg" height="36" alt="CV (PDF)"></a>
 </p>
 
 ---
@@ -65,8 +65,6 @@ I build with **Python, FastAPI and SQL** and like projects that solve a concrete
   </tr>
 </table>
 
-<sub>MedKB extends my diploma thesis part and uses example data only, not a medical product. Its free hosting sleeps when idle, so the first request can take about half a minute.</sub>
-
 ---
 
 ### Tech
@@ -74,7 +72,3 @@ I build with **Python, FastAPI and SQL** and like projects that solve a concrete
 <p>
   <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,sqlite,js,ts,react,nextjs,html,css,docker,git,github,azure&perline=14" alt="Python, FastAPI, PostgreSQL, SQLite, JavaScript, TypeScript, React, Next.js, HTML, CSS, Docker, Git, GitHub, Azure" />
 </p>
-
-**Business and cloud:** SAP ERP and Odoo (basics), Microsoft Azure (basics), MS Office
-
-**Certificates:** Microsoft Azure Fundamentals (2025) · SAP ERP Fundamentals (2026) · Odoo 18 Business Game (2026) · CLIL Certificate (2026)
