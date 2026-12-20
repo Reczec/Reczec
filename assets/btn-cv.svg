@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="36" viewBox="0 0 76 36" role="img" aria-label="CV">
+  <rect x="0.75" y="0.75" width="74.5" height="34.5" rx="17.25" fill="#E39A1F" fill-opacity="0.14" stroke="#E39A1F" stroke-opacity="0.55" stroke-width="1.5"/>
+  <g transform="translate(15 10)" fill="none" stroke="#E39A1F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 1.5h5.5L13 5v9.5H4z"/><path d="M9.5 1.5V5H13M6.3 8.5h4.4M6.3 11h4.4"/></g>
+  <text x="38" y="23" fill="#E39A1F" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">CV</text>
+</svg>
