@@ -16,13 +16,13 @@
 
 ### About me
 
-| | |
-|---|---|
-| **Now** | IT & Digital Operations Specialist at Axis Trading and Marketing e.U., Vienna (since 04/2025): Shopify online shop, WordPress website, online ads and day-to-day IT |
-| **Studies** | BSc Business Informatics, evening programme, FH Technikum Wien (from 02/2027, entry into semester 2) |
-| **School** | TGM Wien, HTL diploma and Matura in Industrial Engineering – Business Informatics (2026) |
-| **Looking for** | A junior role in software development, IT support or business software / ERP in Vienna |
-| **Languages** | German and Turkish (native), English (fluent) |
+<table>
+  <tr><td nowrap><b>Now</b></td><td>IT &amp; Digital Operations Specialist at Axis Trading and Marketing e.U., Vienna (since 04/2025): Shopify online shop, WordPress website, online ads and day-to-day IT</td></tr>
+  <tr><td nowrap><b>Studies</b></td><td>BSc Business Informatics, evening programme, FH Technikum Wien (from 02/2027, entry into semester 2)</td></tr>
+  <tr><td nowrap><b>School</b></td><td>TGM Wien, HTL diploma and Matura in Industrial Engineering – Business Informatics (2026)</td></tr>
+  <tr><td nowrap><b>Looking for</b></td><td>A junior role in software development, IT support or business software / ERP in Vienna</td></tr>
+  <tr><td nowrap><b>Languages</b></td><td>German and Turkish (native), English (fluent)</td></tr>
+</table>
 
 I build with **Python, FastAPI and SQL** and like projects that solve a concrete problem. My diploma thesis team worked on AI in healthcare; my part was a web-based medical knowledge database, which I later rebuilt and extended on my own as **MedKB**.
 
