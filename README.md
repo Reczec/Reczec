@@ -14,9 +14,9 @@
 
 ---
 
-### About me
+<h3 align="center">About me</h3>
 
-<table>
+<table align="center">
   <tr><td nowrap><b>Now</b></td><td>IT &amp; Digital Operations Specialist at Axis Trading and Marketing e.U.</td></tr>
   <tr><td nowrap><b>Studies</b></td><td>BSc Business Informatics, evening programme, FH Technikum Wien</td></tr>
   <tr><td nowrap><b>School</b></td><td>TGM Wien, HTL diploma and Matura in Industrial Engineering – Business Informatics (2026)</td></tr>
@@ -24,13 +24,13 @@
   <tr><td nowrap><b>Languages</b></td><td>German and Turkish (native), English (fluent)</td></tr>
 </table>
 
-I build with **Python, FastAPI and SQL** and like projects that solve a concrete problem. My diploma thesis team worked on AI in healthcare; my part was a web-based medical knowledge database, which I later rebuilt and extended on my own as **MedKB**.
+<p align="center">I build with <b>Python, FastAPI and SQL</b>.<br>My diploma thesis part grew into <b>MedKB</b>, which I rebuilt and extended on my own.</p>
 
 ---
 
-### Projects
+<h3 align="center">Projects</h3>
 
-<table>
+<table align="center">
   <tr>
     <td width="50%" valign="top">
       <a href="https://medkb.onrender.com"><img src="assets/medkb.jpg" width="100%" alt="MedKB screenshot"></a>
@@ -67,8 +67,8 @@ I build with **Python, FastAPI and SQL** and like projects that solve a concrete
 
 ---
 
-### Tech
+<h3 align="center">Tech</h3>
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,sqlite,js,ts,react,nextjs,html,css,docker,git,github,azure&perline=14" alt="Python, FastAPI, PostgreSQL, SQLite, JavaScript, TypeScript, React, Next.js, HTML, CSS, Docker, Git, GitHub, Azure" />
 </p>
