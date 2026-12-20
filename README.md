@@ -24,7 +24,7 @@
   <tr><td nowrap><b>Languages</b></td><td>German and Turkish (native), English (fluent)</td></tr>
 </table>
 
-<p align="center">I build with <b>Python, FastAPI and SQL</b>.<br>My diploma thesis part grew into <b>MedKB</b>, which I rebuilt and extended on my own.</p>
+<p align="center">I build with <b>Python, FastAPI and SQL</b>.<br>I rebuilt my diploma thesis part and extended it on my own as <b>MedKB</b>.</p>
 
 ---
 
