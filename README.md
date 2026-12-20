@@ -19,7 +19,7 @@
 
 ### About me
 
-- 💼 **Now:** IT & Digital Operations Specialist at Axis Trading and Marketing e.U., Vienna (since 04/2025)
+- 💼 **Now:** IT & Digital Operations Specialist at Axis Trading and Marketing e.U., Vienna (since 04/2025): Shopify online shop, WordPress website, online ads and day-to-day IT
 - 🎓 **Studies:** BSc Business Informatics, evening programme, FH Technikum Wien (from 02/2027, entry into semester 2)
 - 🏫 **School:** TGM Wien, HTL diploma and Matura in Industrial Engineering – Business Informatics (2026)
 - 🔎 **Looking for:** a junior role in software development, IT support or business software / ERP in Vienna
