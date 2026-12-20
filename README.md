@@ -6,10 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="https://reczec.github.io/recep-portfolio/"><img src="https://img.shields.io/badge/Portfolio-0A0B0D?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/recep-ba%C5%9F/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:Recep.Bas_@hotmail.com"><img src="https://img.shields.io/badge/E--mail-343842?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="E-mail"></a>
-  <a href="https://reczec.github.io/recep-portfolio/cv/CV_Recep_Bas.pdf"><img src="https://img.shields.io/badge/CV-PDF-9DB4FF?style=flat-square&labelColor=343842" alt="CV (PDF)"></a>
+  <a href="https://reczec.github.io/recep-portfolio/"><img src="https://img.shields.io/badge/Portfolio-21262D?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/recep-ba%C5%9F/"><img src="https://img.shields.io/badge/LinkedIn-21262D?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:Recep.Bas_@hotmail.com"><img src="https://img.shields.io/badge/E--mail-21262D?style=for-the-badge" alt="E-mail"></a>
+  <a href="https://reczec.github.io/recep-portfolio/cv/CV_Recep_Bas.pdf"><img src="https://img.shields.io/badge/CV_(PDF)-21262D?style=for-the-badge" alt="CV (PDF)"></a>
 </p>
 
 ---
